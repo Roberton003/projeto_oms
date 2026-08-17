@@ -1,3 +1,17 @@
+<div align="center">
+
+# projeto_oms
+
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Data Warehouse](https://img.shields.io/badge/Data_Warehouse-Kimball-0284c7?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+
+<p><b>Data Warehouse dimensional de saúde global com dados da OMS (World Health Organization).</b></p>
+
+<img src="docs/images/project-hero.svg" alt="projeto_oms Hero Banner" width="760">
+
+</div>
+
 # WHO Global Health Observatory — Star Schema Analytics
 
 Pipeline analítico sobre dados públicos de saúde global da **Organização Mundial da Saúde (WHO GHO API)**, modelado em Star Schema com **dbt + DuckDB**.
